@@ -1,5 +1,7 @@
 # RE4 Chaveiros
 
+**by Baziels**
+
 Veja os próximos chaveiros do estande de tiro de **Resident Evil 4 Remake** e acompanhe sua coleção ao vivo. Aplicativo em português para Windows x64, testado na versão Steam da campanha principal.
 
 **[Baixar para Windows](https://github.com/Baziels/RE4-Chaveiros/releases/latest/download/RE4-Chaveiros.exe)** · [Versões e notas](https://github.com/Baziels/RE4-Chaveiros/releases)

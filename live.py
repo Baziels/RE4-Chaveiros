@@ -124,7 +124,8 @@ gold = "#efc37a"
 muted = "#a1b1b6"
 green = "#77deb7"
 root = tk.Tk()
-root.title("RE4  •  Chaveiros ao vivo")
+AUTHOR = "by Baziels"
+root.title(f"RE4 Chaveiros ao vivo  •  {AUTHOR}  •  v1.0.1")
 root.configure(bg=bg)
 root.geometry(
     f"{min(1220, root.winfo_screenwidth() - 40)}x{min(850, root.winfo_screenheight() - 90)}"
@@ -155,7 +156,8 @@ def button(f, t, fn):
 
 
 head = line()
-label(head, "RE4   /   CHAVEIROS     ", gold, 16)
+label(head, "RE4   /   CHAVEIROS", gold, 16)
+label(head, AUTHOR, fg, 11).pack_configure(padx=(6, 18))
 status = label(head, "Conectando…", green)
 top = tk.BooleanVar()
 tk.Checkbutton(
